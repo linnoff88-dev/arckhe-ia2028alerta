@@ -125,7 +125,7 @@ html {
 
   /* PRIMARY (âmbar) — em claro NêO serve de TEXTO (1.53:1). Só fill/borda. */
   --primary:      hsl(var(--c-amber-h) var(--c-amber-s) var(--c-amber-l));
-  --primary-ink:  #92400e;  /* amber-800: âmbar quando precisa virar TEXTO em claro */
+  --primary-ink:  #6C67BD;  /* amber-800: âmbar quando precisa virar TEXTO em claro */
   --on-primary:   #1a1a1a;  /* texto sobre fill âmbar (escuro, alto contraste) */
 
   --accent-2:     hsl(var(--c-cyan-h) var(--c-cyan-s) 38%); /* ciano escurecido p/ texto em claro */
@@ -147,11 +147,11 @@ html {
   --border:    #374151;   /* gray-700 */
   --border-strong: #4b5563;
 
-  --primary:      hsl(var(--c-amber-h) var(--c-amber-s) var(--c-amber-l)); /* #FACC15 */
+  --primary:      hsl(var(--c-amber-h) var(--c-amber-s) var(--c-amber-l)); /* #6C67BD */
   --primary-ink:  var(--primary);  /* em dark o âmbar PODE ser texto */
   --on-primary:   #111827;         /* texto sobre fill âmbar */
 
-  --accent-2:     hsl(var(--c-cyan-h) var(--c-cyan-s) var(--c-cyan-l)); /* #38bdf8 */
+  --accent-2:     hsl(var(--c-cyan-h) var(--c-cyan-s) var(--c-cyan-l)); /* #697B93 */
 
   /* em dark o acento é claro o suficiente p/ texto — sem offset */
   --accent-l-text: var(--accent-l);

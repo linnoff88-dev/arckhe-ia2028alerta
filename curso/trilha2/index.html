@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="ia2028alerta">
@@ -62,7 +63,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -107,16 +108,16 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
     /* sem gradientes + especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     /* âmbar como TEXTO precisa escurecer no claro (A-VERIFICAR legível — erro #23) */
     html:not(.dark) .text-amber-400 { color: #b45309; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     /* dark - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -220,7 +221,7 @@
             <filter id="t2-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="t2-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#3b82f6" opacity="0.12"/></pattern>
             <marker id="t2-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"/></marker>
-            <marker id="t2-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="t2-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="240" fill="url(#t2-grid)"/>
           <!-- eixos -->
@@ -238,9 +239,9 @@
             <g filter="url(#t2-glow)"><circle cx="580" cy="56" r="8" fill="#0e1622" stroke="url(#t2-grad)" stroke-width="2.5"/></g><text x="580" y="40" text-anchor="middle" fill="#bfdbfe" font-weight="600">16 h+</text>
           </g>
           <!-- seta para o benchmark -->
-          <path d="M626,76 C710,76 726,120 798,120" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.6" marker-end="url(#t2-ahc)"/>
+          <path d="M626,76 C710,76 726,120 798,120" fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.6" marker-end="url(#t2-ahc)"/>
           <!-- benchmark -->
-          <g filter="url(#t2-glow)"><rect x="798" y="84" width="178" height="72" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+          <g filter="url(#t2-glow)"><rect x="798" y="84" width="178" height="72" rx="14" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
           <text x="887" y="114" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-weight="600" font-size="14.5">Benchmark</text>
           <text x="887" y="134" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11.5">mede a tarefa-limite</text>
         </svg>

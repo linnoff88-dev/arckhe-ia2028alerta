@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="ia2028alerta">
@@ -62,7 +63,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -106,13 +107,13 @@
     html:not(.dark) .hover\:text-blue-400:hover { color: #2563eb; }
     html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,0.08); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
@@ -225,17 +226,17 @@
             <filter id="m31-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="m31-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern>
             <marker id="m31-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker>
-            <marker id="m31-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="m31-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="240" fill="url(#m31-grid)"/>
           <g filter="url(#m31-glow)"><rect x="40" y="92" width="150" height="56" rx="13" fill="#1a1230" stroke="url(#m31-grad)" stroke-width="2"/></g>
           <text x="115" y="116" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="15">modelo</text>
           <text x="115" y="135" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="11">1 capacidade</text>
           <path d="M194,120 L300,120" fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.6" marker-end="url(#m31-ah)"/>
-          <rect x="304" y="92" width="160" height="56" rx="13" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="304" y="92" width="160" height="56" rx="13" fill="#0e1b26" stroke="#697B93" stroke-width="2"/>
           <text x="384" y="116" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-weight="600" font-size="14">harness</text>
           <text x="384" y="135" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-size="11">o medidor</text>
-          <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.5">
+          <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.5">
             <path d="M468,108 C560,108 580,52 660,52" marker-end="url(#m31-ahc)"/>
             <path d="M468,120 L660,120" marker-end="url(#m31-ahc)"/>
             <path d="M468,132 C560,132 580,188 660,188" marker-end="url(#m31-ahc)"/>
@@ -502,7 +503,7 @@ Tarefa: faça o teste passar. &lt;descreva aqui a sua funçêo ou cole um códig
               <filter id="m31c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
               <pattern id="m31c-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#a855f7" opacity="0.10"/></pattern>
               <marker id="m31c-ahg" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#4ade80"/></marker>
-              <marker id="m31c-aha" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"/></marker>
+              <marker id="m31c-aha" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"/></marker>
             </defs>
             <rect x="0" y="0" width="1000" height="230" fill="url(#m31c-grid)"/>
             <g filter="url(#m31c-glow)"><path d="M150,115 L250,60 L350,115 L250,170 Z" fill="#1a1230" stroke="#c084fc" stroke-width="2"/></g>
@@ -510,14 +511,14 @@ Tarefa: faça o teste passar. &lt;descreva aqui a sua funçêo ou cole um códig
             <text x="250" y="128" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="12">trapaça?</text>
             <path d="M350,95 C440,70 470,66 560,66" fill="none" stroke="#4ade80" stroke-width="1.8" opacity="0.7" marker-end="url(#m31c-ahg)"/>
             <text x="430" y="58" fill="#4ade80" font-family="Inter,sans-serif" font-weight="600" font-size="12">sim</text>
-            <path d="M350,135 C440,160 470,170 560,170" fill="none" stroke="#fbbf24" stroke-width="1.8" opacity="0.7" marker-end="url(#m31c-aha)"/>
-            <text x="430" y="186" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="600" font-size="12">nêo</text>
+            <path d="M350,135 C440,160 470,170 560,170" fill="none" stroke="#AA85B1" stroke-width="1.8" opacity="0.7" marker-end="url(#m31c-aha)"/>
+            <text x="430" y="186" fill="#AA85B1" font-family="Inter,sans-serif" font-weight="600" font-size="12">nêo</text>
             <rect x="560" y="44" width="300" height="46" rx="11" fill="#0e2018" stroke="#4ade80" stroke-width="1.8"/>
             <text x="576" y="64" fill="#86efac" font-family="Inter,sans-serif" font-weight="600" font-size="13">Monitor vivo — bom sinal</text>
             <text x="576" y="80" fill="#bbf7d0" font-family="Inter,sans-serif" font-size="11">o detector está fazendo o trabalho</text>
-            <rect x="560" y="146" width="300" height="48" rx="11" fill="#1f1604" stroke="#fbbf24" stroke-width="1.8"/>
+            <rect x="560" y="146" width="300" height="48" rx="11" fill="#1f1604" stroke="#AA85B1" stroke-width="1.8"/>
             <text x="576" y="167" fill="#fcd34d" font-family="Inter,sans-serif" font-weight="600" font-size="13">Limpo… ou evasêo melhor?</text>
-            <text x="576" y="183" fill="#fde68a" font-family="Inter,sans-serif" font-size="11">silêncio nêo prova segurança</text>
+            <text x="576" y="183" fill="#AA85B1" font-family="Inter,sans-serif" font-size="11">silêncio nêo prova segurança</text>
           </svg>
           <p class="text-xs text-neutral-500 mt-2">Leia assim: o ramo verde (detectou) é o resultado que <strong class="text-neutral-400">tranquiliza</strong>; o ramo âmbar (nêo detectou) é o que exige cautela — pode ser ausência de problema ou ausência de visêo.</p>
         </div>

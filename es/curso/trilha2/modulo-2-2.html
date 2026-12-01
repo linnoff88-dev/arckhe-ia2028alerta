@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <link rel="alternate" hreflang="pt-BR" href="../../../curso/trilha2/modulo-2-2.html">
   <link rel="alternate" hreflang="en" href="../../../en/curso/trilha2/modulo-2-2.html">
   <link rel="alternate" hreflang="es" href="./modulo-2-2.html">
@@ -107,7 +108,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../../assets/learn.css">
@@ -151,16 +152,16 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
     /* sem gradientes + especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .text-amber-400 { color: #b45309; } /* A-VERIFICAR legível no claro (#23) */
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(180,83,9,0.30); }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     /* dark - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -274,7 +275,7 @@
             <filter id="m22-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="m22-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#3b82f6" opacity="0.12"/></pattern>
             <marker id="m22-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"/></marker>
-            <marker id="m22-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="m22-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="240" fill="url(#m22-grid)"/>
           <!-- caixa-preta -->
@@ -289,15 +290,15 @@
           <g filter="url(#m22-glow)"><rect x="328" y="70" width="210" height="100" rx="14" fill="#0e1622" stroke="url(#m22-grad)" stroke-width="2.5"/></g>
           <text x="433" y="98" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="15">Código reconstruido</text>
           <g font-family="Inter,sans-serif" font-size="11" font-weight="600">
-            <rect x="346" y="112" width="80" height="22" rx="6" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.5"/><text x="386" y="127" text-anchor="middle" fill="#bfe6ff">módulo</text>
-            <rect x="434" y="112" width="86" height="22" rx="6" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.5"/><text x="477" y="127" text-anchor="middle" fill="#bfe6ff">funciones</text>
-            <rect x="346" y="140" width="174" height="22" rx="6" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.5"/><text x="433" y="155" text-anchor="middle" fill="#bfe6ff">comandos / API</text>
+            <rect x="346" y="112" width="80" height="22" rx="6" fill="#0e1b26" stroke="#697B93" stroke-width="1.5"/><text x="386" y="127" text-anchor="middle" fill="#bfe6ff">módulo</text>
+            <rect x="434" y="112" width="86" height="22" rx="6" fill="#0e1b26" stroke="#697B93" stroke-width="1.5"/><text x="477" y="127" text-anchor="middle" fill="#bfe6ff">funciones</text>
+            <rect x="346" y="140" width="174" height="22" rx="6" fill="#0e1b26" stroke="#697B93" stroke-width="1.5"/><text x="433" y="155" text-anchor="middle" fill="#bfe6ff">comandos / API</text>
           </g>
           <!-- seta para testes -->
-          <path d="M542,120 C620,120 636,120 700,120" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.6" marker-end="url(#m22-ahc)"/>
+          <path d="M542,120 C620,120 636,120 700,120" fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.6" marker-end="url(#m22-ahc)"/>
           <text x="621" y="108" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11">¿supera las pruebas?</text>
           <!-- suíte de testes original -->
-          <g filter="url(#m22-glow)"><rect x="704" y="80" width="252" height="80" rx="14" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+          <g filter="url(#m22-glow)"><rect x="704" y="80" width="252" height="80" rx="14" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
           <text x="830" y="110" text-anchor="middle" fill="#bfe6ff" font-family="Inter,sans-serif" font-weight="600" font-size="14.5">Suite de pruebas original</text>
           <text x="830" y="132" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11.5">mide el % de comportamiento idéntico</text>
           <text x="500" y="206" text-anchor="middle" fill="#9aa4b2" font-family="Inter,sans-serif" font-size="12">La puntuación no indica si «parece correcto»: mide cuánto se comporta el software reconstruido como el original.</text>
@@ -377,7 +378,7 @@
               <filter id="m22b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
               <pattern id="m22b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#3b82f6" opacity="0.12"/></pattern>
               <marker id="m22b-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"/></marker>
-              <marker id="m22b-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+              <marker id="m22b-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
             </defs>
             <rect x="0" y="0" width="1000" height="240" fill="url(#m22b-grid)"/>
             <g fill="none" stroke="#60a5fa" stroke-width="1.8" opacity="0.6">
@@ -387,7 +388,7 @@
               <path d="M196,120 C300,120 320,160 452,160" marker-end="url(#m22b-ah)"/>
               <path d="M196,120 C300,120 320,200 452,200" marker-end="url(#m22b-ah)"/>
             </g>
-            <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55">
+            <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.55">
               <path d="M598,40  C700,40 720,120 800,120" marker-end="url(#m22b-ahc)"/>
               <path d="M598,80  C700,80 720,120 800,120" marker-end="url(#m22b-ahc)"/>
               <path d="M598,120 L800,120" marker-end="url(#m22b-ahc)"/>
@@ -398,11 +399,11 @@
             <text x="118" y="116" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="15">La pregunta</text>
             <text x="118" y="136" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">¿puede terminar sola?</text>
             <g font-family="Inter,sans-serif" font-size="12" font-weight="600">
-              <g class="wf-a"><rect x="452" y="26" width="146" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="525" y="45" text-anchor="middle" fill="#bfe6ff">bioinformática</text></g>
-              <g class="wf-a"><rect x="452" y="66" width="146" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="525" y="85" text-anchor="middle" fill="#bfe6ff">utilidades de Unix</text></g>
-              <g class="wf-a"><rect x="452" y="106" width="146" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="525" y="125" text-anchor="middle" fill="#bfe6ff">criptografía</text></g>
-              <g class="wf-a"><rect x="452" y="146" width="146" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="525" y="165" text-anchor="middle" fill="#bfe6ff">intérpretes</text></g>
-              <g class="wf-a"><rect x="452" y="186" width="146" height="28" rx="8" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="525" y="205" text-anchor="middle" fill="#bfe6ff">… 25 en total</text></g>
+              <g class="wf-a"><rect x="452" y="26" width="146" height="28" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="525" y="45" text-anchor="middle" fill="#bfe6ff">bioinformática</text></g>
+              <g class="wf-a"><rect x="452" y="66" width="146" height="28" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="525" y="85" text-anchor="middle" fill="#bfe6ff">utilidades de Unix</text></g>
+              <g class="wf-a"><rect x="452" y="106" width="146" height="28" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="525" y="125" text-anchor="middle" fill="#bfe6ff">criptografía</text></g>
+              <g class="wf-a"><rect x="452" y="146" width="146" height="28" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="525" y="165" text-anchor="middle" fill="#bfe6ff">intérpretes</text></g>
+              <g class="wf-a"><rect x="452" y="186" width="146" height="28" rx="8" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="525" y="205" text-anchor="middle" fill="#bfe6ff">… 25 en total</text></g>
             </g>
             <g filter="url(#m22b-glow)"><rect x="800" y="90" width="156" height="60" rx="14" fill="#0e1622" stroke="url(#m22b-grad)" stroke-width="2.5"/></g>
             <text x="878" y="116" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="15">Puntuación</text>

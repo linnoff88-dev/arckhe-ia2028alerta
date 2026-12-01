@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <link rel="alternate" hreflang="pt-BR" href="../../../curso/trilha3/index.html">
   <link rel="alternate" hreflang="en" href="../../../en/curso/trilha3/index.html">
   <link rel="alternate" hreflang="es" href="./index.html">
@@ -107,7 +108,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../../assets/learn.css">
@@ -153,13 +154,13 @@
     html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,0.08); }
     /* sem gradientes + especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     /* dark - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -263,7 +264,7 @@
             <filter id="t3-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="t3-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#a855f7" opacity="0.12"/></pattern>
             <marker id="t3-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"/></marker>
-            <marker id="t3-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="t3-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="250" fill="url(#t3-grid)"/>
           <!-- ESCUDO (seguranca/alinhamento) -->
@@ -274,7 +275,7 @@
           <!-- seta escudo -> olho -->
           <path d="M174,140 L300,140" fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.6" marker-end="url(#t3-ah)"/>
           <!-- OLHO (monitoramento) -->
-          <g><path d="M312,140 C360,98 452,98 500,140 C452,182 360,182 312,140 Z" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+          <g><path d="M312,140 C360,98 452,98 500,140 C452,182 360,182 312,140 Z" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
           <circle cx="406" cy="140" r="26" fill="#1a1230" stroke="#c084fc" stroke-width="2"/>
           <circle cx="406" cy="140" r="11" fill="#a855f7"/>
           <text x="406" y="208" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-weight="600" font-size="14">Monitoreo</text>
@@ -286,13 +287,13 @@
           <text x="662" y="138" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="700" font-size="20">2028</text>
           <text x="662" y="157" text-anchor="middle" fill="#d8b4fe" font-family="Inter,sans-serif" font-size="11">abanico de futuros</text>
           <!-- BIFURCACAO (ciano) -->
-          <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55">
+          <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.55">
             <path d="M724,128 C770,128 782,84 824,84" marker-end="url(#t3-ahc)"/>
             <path d="M724,152 C770,152 782,196 824,196" marker-end="url(#t3-ahc)"/>
           </g>
           <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-            <g class="wf-a"><rect x="824" y="66" width="150" height="34" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="899" y="88" text-anchor="middle" fill="#bfe6ff">el bucle se cierra</text></g>
-            <g class="wf-a"><rect x="824" y="180" width="150" height="34" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/><text x="899" y="202" text-anchor="middle" fill="#bfe6ff">el bucle no se cierra</text></g>
+            <g class="wf-a"><rect x="824" y="66" width="150" height="34" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="899" y="88" text-anchor="middle" fill="#bfe6ff">el bucle se cierra</text></g>
+            <g class="wf-a"><rect x="824" y="180" width="150" height="34" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/><text x="899" y="202" text-anchor="middle" fill="#bfe6ff">el bucle no se cierra</text></g>
           </g>
           <text x="500" y="34" text-anchor="middle" fill="#9aa4b2" font-family="Inter,sans-serif" font-size="12">2028 no es la fecha de la singularidad: es un abanico de futuros. Lo que observes determina qué camino se toma.</text>
         </svg>
